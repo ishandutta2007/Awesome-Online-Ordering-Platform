@@ -28,7 +28,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## Table of Contents
 
-- [SaaS/Hosted Platforms](#saas-products)
+- [SaaS/Hosted Platforms](#saashosted-platforms)
 
 - [Open-Source GitHub Projects](#open-source-github-projects)
 
@@ -40,63 +40,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-- **[Owner.com](https://www.owner.com/)**  
-
-  AI-powered all-in-one platform for independent restaurants combining website, online ordering, CRM, loyalty, and marketing with a focus on direct, low-commission orders.
-
-
-
-- **[ChowNow](https://www.chownow.com/)**  
-
-  Commission-free direct online ordering platform popular with independent restaurants, including marketing tools and broad POS integrations.
-
-
-
-- **[Flipdish](https://www.flipdish.com/)**  
-
-  White-label online ordering, apps, and kiosk solutions for restaurants and multi-location brands.
-
-
-
-- **[GloriaFood](https://www.gloriafood.com/)**  
-
-  Long-standing free/ freemium online ordering system widely used by smaller restaurants (note: check current status and migration options).
-
-
-
-- **[Toast Online Ordering](https://www.toasttab.com/)**  
-
-  Native online ordering tightly integrated with the Toast POS ecosystem for restaurants already on Toast.
-
-
-
-- **[Square Online](https://squareup.com/us/en/online-store)**  
-
-  Simple, low-cost (including free-tier) online ordering and storefront for restaurants and businesses already using Square.
-
-
-
-- **[Deliverect Ordering](https://www.deliverect.com/)**  
-
-  Online ordering and channel-management capabilities within Deliverect’s broader restaurant delivery and POS integration platform.
-
-
-
-- **[Menufy](https://www.menufy.com/)**  
-
-  Commission-free online ordering and marketing tools aimed at independent restaurants.
-
-
-
-- **[Restolabs](https://www.restolabs.com/)**  
-
-  Online ordering, website, and restaurant technology platform supporting direct orders and multi-location needs.
-
-
-
-- **[Popmenu](https://www.popmenu.com/)**  
-
-  Menu-forward website, online ordering, and marketing automation platform for restaurants.
+| Platform | Description | Starting Pricing | Free Tier / Free Trial Limits |
+| :--- | :--- | :--- | :--- |
+| **[Owner.com](https://www.owner.com/)** | AI-powered all-in-one platform for independent restaurants combining custom website, online ordering, CRM, loyalty, and marketing automation. | **$249/month** (+ 5% order fee) or **$499/month** flat rate (plus 5% guest fee) | **No free tier or trial**; free interactive product demo available upon request |
+| **[ChowNow](https://www.chownow.com/)** | Commission-free direct online ordering system with branded takeout/delivery channels, marketing tools, and broad POS integrations. | **$119/month** (annual plan) or **$199/month** (month-to-month) + 2.95% + $0.29 processing fee (one-time setup fee $119–$499) | **No free tier or trial**; free live product demo available upon request |
+| **[Flipdish](https://www.flipdish.com/)** | White-label online ordering platform, branded mobile apps, and self-service kiosk solutions for restaurants and multi-location franchises. | **€69/month** (~**$75–$79/month**) + 2%–7% commission per order & 1.4% + 10p processing fee | **No free tier or trial**; free custom product demo available upon request |
+| **[GloriaFood](https://www.gloriafood.com/)** | Lightweight online ordering widget and Facebook ordering engine for small restaurants *(Discontinued for new signups; sunsetting April 30, 2027)*. | **$0/month** base software (Paid add-ons: online credit card payments $29/mo, advanced marketing $19/mo, POS integration $49/mo) | **Free forever plan** with unlimited orders across unlimited locations for cash/pickup orders; no card processing in free plan *(closed to new signups)* |
+| **[Toast Online Ordering](https://www.toasttab.com/)** | Native online ordering and digital takeout module tightly integrated with the Toast POS hardware and restaurant management system. | **$75/month** for Online Ordering add-on (Toast POS base software starts at $0/mo Starter Kit with 3.09%–3.69% + $0.15 processing, or $69/mo standard) | **No free tier or trial for online ordering** (Basic POS Starter Kit has a $0/mo software tier for in-person orders only; free product demo available) |
+| **[Square Online](https://squareup.com/us/en/online-store)** | Turnkey e-commerce storefront and online ordering system tightly synchronized with Square POS inventory and payments. | **$0/month** on Free plan (2.9% + 30¢ processing fee per transaction); **$49/month** for Plus plan (2.6% + 30¢ per transaction) | **Free forever plan** with unlimited menu items and orders; includes Square branding badge on site, standard themes only, and excludes abandoned cart recovery |
+| **[Deliverect Ordering](https://www.deliverect.com/)** | Direct ordering storefronts, QR table ordering, and aggregator/delivery channel management integrated with restaurant POS. | **€69/month** (~**$75/month**) + one-time onboarding fee (starter tier covers up to ~350 orders/month) | **No free tier or trial**; free 1-on-1 guided product demo available upon request |
+| **[Menufy](https://www.menufy.com/)** | Fully managed custom online ordering websites and automated marketing for independent restaurants and takeout businesses. | **$149/month** (12-month agreement) or **$179/month** (month-to-month) + $1.75 customer convenience fee & 2.75% + $0.30 processing fee | **No free tier or trial**; free demo and onboarding consultation available upon request |
+| **[Restolabs](https://www.restolabs.com/)** | Commission-free online ordering platform, branded ordering widgets, and multi-location menu management. | **$69/month** (Basic plan, billed monthly) or **$55/month** (billed annually) with unlimited orders | **30-day free trial** with full platform access (no credit card required); no permanent free tier |
+| **[Popmenu](https://www.popmenu.com/)** | Interactive dynamic menu platform with built-in online ordering, AI phone answering, automated guest marketing, and review management. | **$159/month** (Starter tier, billed annually) or **$199/month** (month-to-month) + **$1.00** flat fee per online order | **No free tier or trial**; free personalized product demo available upon request |
 
 
 

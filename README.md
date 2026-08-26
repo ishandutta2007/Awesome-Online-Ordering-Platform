@@ -67,7 +67,7 @@ The table below is sorted in **descending order by company scale** (Market Capit
 
 The following open-source repositories are ranked in **descending order by GitHub star count**. Star badges link directly to each repository's stargazers community.
 
-| 📦 Repository & Project | ⭐ GitHub Stars | 💻 Tech Stack | 📋 Description & Architecture |
+| 📦 Repository & Project | ⭐ GitHub_Stars | 💻 Tech Stack | 📋 Description & Architecture |
 | :--- | :--- | :--- | :--- |
 | **[TastyIgniter](https://github.com/tastyigniter/TastyIgniter)** | [![GitHub stars](https://img.shields.io/github/stars/tastyigniter/TastyIgniter?style=social&color=white)](https://github.com/tastyigniter/TastyIgniter/stargazers) | PHP / Laravel, MySQL, Blade | Comprehensive, production-ready open-source online ordering, table reservation, and restaurant management platform with modular extension marketplace. |
 | **[FlutterFoodybite](https://github.com/JideGuru/FlutterFoodybite)** | [![GitHub stars](https://img.shields.io/github/stars/JideGuru/FlutterFoodybite?style=social&color=white)](https://github.com/JideGuru/FlutterFoodybite/stargazers) | Flutter, Dart | Exquisite cross-platform mobile restaurant discovery and food ordering UI client with modern fluid animations and category filtering. |
